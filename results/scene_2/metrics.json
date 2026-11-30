@@ -1,0 +1,49 @@
+{
+  "seed": 2,
+  "obstacle_count": 100,
+  "resolution_m": 0.5,
+  "start": [
+    1.0,
+    2.0,
+    0.0
+  ],
+  "goal": [
+    18.0,
+    18.0,
+    3.0
+  ],
+  "safety_margin_m": 0.2,
+  "nominal_speed_m_s": 1.0,
+  "status": "success",
+  "search_seconds": 0.09752529200000001,
+  "shortening_seconds": 0.009325042000000006,
+  "planning_seconds": 0.10685033400000002,
+  "expanded_nodes": 1554,
+  "raw_length_m": 24.873821952370317,
+  "path_length_m": 23.6956338669225,
+  "raw_points": 36,
+  "path_points": 5,
+  "edge_checks": 1412,
+  "trajectory_seconds": 0.003514124999999979,
+  "safety_certified": true,
+  "certificate_attempts": 14,
+  "duration_s": 23.6956338669225,
+  "waypoint_error_m": 0.0,
+  "join_position_error_m": 0.0,
+  "join_velocity_error": 0.0,
+  "join_acceleration_error": 0.0,
+  "jerk_squared_integral": 129.61006683010964,
+  "velocity_scale": 0.0,
+  "fallback_stop_at_knots": true,
+  "sampled_trajectory_length_m": 23.695633866922496,
+  "sampled_min_obstacle_clearance_m": 0.20557471390664084,
+  "sampled_peak_speed_m_s": 1.8749975548955495,
+  "sampled_peak_acceleration_m_s2": 3.0855081371214803,
+  "sample_step_s": 0.02,
+  "runtime": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "matplotlib": "3.9.4",
+    "platform": "macOS-26.6-arm64-arm-64bit"
+  }
+}

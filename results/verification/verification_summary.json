@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-29",
+  "unit_tests": {
+    "total": 14,
+    "passed": 14,
+    "failed": 0,
+    "environments": [
+      "Python 3.9.6 / NumPy 2.0.2 / Matplotlib 3.9.4",
+      "Python 3.12.14 / NumPy 2.5.5 / Matplotlib 3.11.2"
+    ]
+  },
+  "default_entry_point": {
+    "headless_exit_code": 0,
+    "figure_count_before_show": 2,
+    "native_macos_gui_exit_code": 0,
+    "native_macos_window_count": 2,
+    "native_gui_test": "Opened the two native macOS Matplotlib figures, drew both canvases, ran the event loop briefly, then closed both."
+  },
+  "experiments": {
+    "density_cases": 30,
+    "valid_endpoints": 24,
+    "invalid_endpoints": 6,
+    "success_on_valid_cases": 24,
+    "resolution_cases": 3,
+    "successful_resolution_cases": 3
+  },
+  "report": {
+    "pages": 6,
+    "editable_equations": 9,
+    "figures": 7,
+    "tables": 4,
+    "recent_papers": 5,
+    "visual_review": "All six pages inspected; no missing Chinese glyphs, clipped equations or images.",
+    "editorial_review": {
+      "revised_paragraphs_or_captions": 20,
+      "body_keywords_removed": [
+        "课程",
+        "作业",
+        "教师",
+        "验收"
+      ],
+      "technical_invariants": "All equations, table cells and embedded figure bytes matched the previous report.",
+      "page_count": 6,
+      "visual_review": "All six revised pages inspected."
+    }
+  }
+}

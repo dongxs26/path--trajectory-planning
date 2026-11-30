@@ -1,0 +1,27 @@
+{
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "platform": "macOS-26.6-arm64-arm-64bit",
+  "processor": "arm",
+  "timing": "perf_counter, one run per map, excludes plotting and map generation; includes grid preparation",
+  "density_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "densities": [
+    50,
+    100,
+    150
+  ],
+  "resolution_seed": 0,
+  "margin_m": 0.2,
+  "invalid_policy": "Retain and count invalid endpoints separately; never resample."
+}
